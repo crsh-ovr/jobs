@@ -106,8 +106,8 @@
       "ok": true,
       "count": 360,
       "error": null,
-      "matched": 79,
-      "dropped_non_us": 52
+      "matched": 77,
+      "dropped_non_us": 50
     },
     {
       "company": "Huntress",
@@ -221,7 +221,7 @@
       "company": "Chainguard",
       "ats": "greenhouse",
       "ok": true,
-      "count": 105,
+      "count": 104,
       "error": null,
       "matched": 3,
       "dropped_non_us": 0
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 533,
+      "count": 532,
       "error": null,
       "matched": 31,
       "dropped_non_us": 0
@@ -392,7 +392,7 @@
       "company": "Rubrik",
       "ats": "greenhouse",
       "ok": true,
-      "count": 232,
+      "count": 231,
       "error": null,
       "matched": 21,
       "dropped_non_us": 12
@@ -464,7 +464,7 @@
       "company": "Harmattan AI",
       "ats": "ashby",
       "ok": true,
-      "count": 190,
+      "count": 188,
       "error": null,
       "matched": 10,
       "dropped_non_us": 7
@@ -806,9 +806,9 @@
       "company": "Candid Health",
       "ats": "ashby",
       "ok": true,
-      "count": 30,
+      "count": 32,
       "error": null,
-      "matched": 10,
+      "matched": 11,
       "dropped_non_us": 0
     },
     {
@@ -832,10 +832,10 @@
   ],
   "any_failures": true,
   "us_only": true,
-  "dropped_non_us": 158,
-  "generated_at": "2026-11-27T19:47:59.418098+00:00",
-  "prior_job_count": 462,
-  "fresh_job_count": 460,
-  "total_job_count": 460,
+  "dropped_non_us": 156,
+  "generated_at": "2026-11-28T18:39:50.937267+00:00",
+  "prior_job_count": 460,
+  "fresh_job_count": 461,
+  "total_job_count": 461,
   "shrink_blocked": false
 }
