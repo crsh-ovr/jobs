@@ -95,7 +95,7 @@
       "company": "SecurityScorecard",
       "ats": "greenhouse",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": null,
       "matched": 3,
       "dropped_non_us": 0
@@ -131,10 +131,10 @@
       "company": "OPSWAT",
       "ats": "greenhouse",
       "ok": true,
-      "count": 91,
+      "count": 93,
       "error": null,
-      "matched": 19,
-      "dropped_non_us": 13
+      "matched": 20,
+      "dropped_non_us": 14
     },
     {
       "company": "Doppel",
@@ -392,7 +392,7 @@
       "company": "Rubrik",
       "ats": "greenhouse",
       "ok": true,
-      "count": 231,
+      "count": 238,
       "error": null,
       "matched": 21,
       "dropped_non_us": 12
@@ -743,7 +743,7 @@
       "company": "Zocdoc",
       "ats": "greenhouse",
       "ok": true,
-      "count": 63,
+      "count": 62,
       "error": null,
       "matched": 13,
       "dropped_non_us": 2
@@ -815,7 +815,7 @@
       "company": "Tennr",
       "ats": "ashby",
       "ok": true,
-      "count": 24,
+      "count": 23,
       "error": null,
       "matched": 3,
       "dropped_non_us": 0
@@ -832,9 +832,9 @@
   ],
   "any_failures": true,
   "us_only": true,
-  "dropped_non_us": 156,
-  "generated_at": "2026-11-28T18:39:50.937267+00:00",
-  "prior_job_count": 460,
+  "dropped_non_us": 157,
+  "generated_at": "2026-11-29T19:00:12.677365+00:00",
+  "prior_job_count": 461,
   "fresh_job_count": 461,
   "total_job_count": 461,
   "shrink_blocked": false
