@@ -50,7 +50,7 @@
       "company": "Vannevar Labs",
       "ats": "greenhouse",
       "ok": true,
-      "count": 36,
+      "count": 35,
       "error": null,
       "matched": 7,
       "dropped_non_us": 0
@@ -104,7 +104,7 @@
       "company": "Okta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 360,
+      "count": 358,
       "error": null,
       "matched": 81,
       "dropped_non_us": 51
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 539,
+      "count": 540,
       "error": null,
       "matched": 30,
       "dropped_non_us": 0
@@ -410,7 +410,7 @@
       "company": "SentinelOne",
       "ats": "greenhouse",
       "ok": true,
-      "count": 228,
+      "count": 227,
       "error": null,
       "matched": 25,
       "dropped_non_us": 16
@@ -464,7 +464,7 @@
       "company": "Harmattan AI",
       "ats": "ashby",
       "ok": true,
-      "count": 200,
+      "count": 199,
       "error": null,
       "matched": 14,
       "dropped_non_us": 10
@@ -833,8 +833,8 @@
   "any_failures": true,
   "us_only": true,
   "dropped_non_us": 144,
-  "generated_at": "2026-12-05T19:03:15.467186+00:00",
-  "prior_job_count": 453,
+  "generated_at": "2026-12-06T19:01:40.036263+00:00",
+  "prior_job_count": 454,
   "fresh_job_count": 450,
   "total_job_count": 454,
   "shrink_blocked": false
