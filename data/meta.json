@@ -104,7 +104,7 @@
       "company": "Okta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 344,
+      "count": 343,
       "error": null,
       "matched": 80,
       "dropped_non_us": 51
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 553,
+      "count": 551,
       "error": null,
       "matched": 32,
       "dropped_non_us": 0
@@ -689,7 +689,7 @@
       "company": "Twin Health",
       "ats": "greenhouse",
       "ok": true,
-      "count": 36,
+      "count": 35,
       "error": null,
       "matched": 8,
       "dropped_non_us": 1
@@ -833,8 +833,8 @@
   "any_failures": true,
   "us_only": true,
   "dropped_non_us": 141,
-  "generated_at": "2026-12-12T03:56:52.817043+00:00",
-  "prior_job_count": 426,
+  "generated_at": "2026-12-13T02:33:06.723075+00:00",
+  "prior_job_count": 431,
   "fresh_job_count": 423,
   "total_job_count": 431,
   "shrink_blocked": false
