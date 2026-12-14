@@ -104,10 +104,10 @@
       "company": "Okta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 343,
+      "count": 340,
       "error": null,
-      "matched": 80,
-      "dropped_non_us": 51
+      "matched": 79,
+      "dropped_non_us": 50
     },
     {
       "company": "Huntress",
@@ -221,7 +221,7 @@
       "company": "Chainguard",
       "ats": "greenhouse",
       "ok": true,
-      "count": 100,
+      "count": 97,
       "error": null,
       "matched": 5,
       "dropped_non_us": 0
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 551,
+      "count": 553,
       "error": null,
       "matched": 32,
       "dropped_non_us": 0
@@ -392,7 +392,7 @@
       "company": "Rubrik",
       "ats": "greenhouse",
       "ok": true,
-      "count": 230,
+      "count": 229,
       "error": null,
       "matched": 23,
       "dropped_non_us": 12
@@ -410,7 +410,7 @@
       "company": "SentinelOne",
       "ats": "greenhouse",
       "ok": true,
-      "count": 186,
+      "count": 188,
       "error": null,
       "matched": 19,
       "dropped_non_us": 12
@@ -743,7 +743,7 @@
       "company": "Zocdoc",
       "ats": "greenhouse",
       "ok": true,
-      "count": 66,
+      "count": 65,
       "error": null,
       "matched": 15,
       "dropped_non_us": 4
@@ -797,7 +797,7 @@
       "company": "Lyra Health",
       "ats": "lever",
       "ok": true,
-      "count": 398,
+      "count": 399,
       "error": null,
       "matched": 8,
       "dropped_non_us": 2
@@ -832,8 +832,8 @@
   ],
   "any_failures": true,
   "us_only": true,
-  "dropped_non_us": 141,
-  "generated_at": "2026-12-13T02:33:06.723075+00:00",
+  "dropped_non_us": 140,
+  "generated_at": "2026-12-14T02:20:26.050584+00:00",
   "prior_job_count": 431,
   "fresh_job_count": 423,
   "total_job_count": 431,
