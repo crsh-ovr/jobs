@@ -5,7 +5,7 @@
       "company": "Horizon3.ai",
       "ats": "ashby",
       "ok": true,
-      "count": 188,
+      "count": 187,
       "error": null,
       "matched": 23,
       "dropped_non_us": 0
@@ -40,10 +40,10 @@
     {
       "company": "Defense Unicorns",
       "ats": "greenhouse",
-      "ok": true,
-      "count": 37,
-      "error": null,
-      "matched": 13,
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/defenseunicorns/jobs?content=true",
+      "matched": 0,
       "dropped_non_us": 0
     },
     {
@@ -203,7 +203,7 @@
       "company": "Spin.AI",
       "ats": "lever",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
       "matched": 0,
       "dropped_non_us": 0
@@ -257,10 +257,10 @@
       "company": "Axonius",
       "ats": "greenhouse",
       "ok": true,
-      "count": 19,
+      "count": 20,
       "error": null,
-      "matched": 1,
-      "dropped_non_us": 1
+      "matched": 2,
+      "dropped_non_us": 2
     },
     {
       "company": "Semgrep",
@@ -347,7 +347,7 @@
       "company": "Socure",
       "ats": "ashby",
       "ok": true,
-      "count": 70,
+      "count": 69,
       "error": null,
       "matched": 14,
       "dropped_non_us": 1
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 561,
+      "count": 560,
       "error": null,
       "matched": 37,
       "dropped_non_us": 0
@@ -832,10 +832,10 @@
   ],
   "any_failures": true,
   "us_only": true,
-  "dropped_non_us": 131,
-  "generated_at": "2026-12-19T15:41:55.482598+00:00",
+  "dropped_non_us": 132,
+  "generated_at": "2026-12-20T15:57:38.949667+00:00",
   "prior_job_count": 407,
-  "fresh_job_count": 398,
+  "fresh_job_count": 385,
   "total_job_count": 407,
   "shrink_blocked": false
 }

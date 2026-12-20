@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:41:55.482598+00:00",
+  "generated_at": "2026-12-20T15:57:38.949667+00:00",
   "jobs": [
     {
       "id": "ashby:horizon3ai:c87e8623-770a-489f-9ab1-1be4a37a3263",
@@ -28,7 +28,7 @@
       "compensation": null,
       "posted_at": "2026-09-14T13:49:00.006+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:33992d18-b7d0-42fb-ad03-eee2e8bd2b78",
@@ -57,7 +57,7 @@
       "compensation": null,
       "posted_at": "2026-11-16T19:23:10.073+00:00",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:7516170a-82ee-42c0-98db-8acd575e6fd0",
@@ -86,7 +86,7 @@
       "compensation": null,
       "posted_at": "2026-11-18T21:29:31.167+00:00",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:ec9a5ca0-2a2d-4e1a-b338-4264cce36a9b",
@@ -115,7 +115,7 @@
       "compensation": null,
       "posted_at": "2026-10-23T14:56:37.374+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:5fb6e5a5-f123-42cb-b356-2daf6bcb6f70",
@@ -144,7 +144,7 @@
       "compensation": null,
       "posted_at": "2026-12-17T19:12:14.574+00:00",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:61bab297-9f6c-40d8-a7af-99ff61066943",
@@ -173,7 +173,7 @@
       "compensation": null,
       "posted_at": "2026-10-13T20:23:08.726+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:37c36a27-6297-4507-8480-29da839deffc",
@@ -202,7 +202,7 @@
       "compensation": null,
       "posted_at": "2026-11-23T16:31:50.185+00:00",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:94bb8459-8891-49f0-a111-2ae2fde02f52",
@@ -231,7 +231,7 @@
       "compensation": null,
       "posted_at": "2026-12-01T20:48:54.089+00:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:58c8ebf7-da89-4daf-b1c9-172d43b284a5",
@@ -260,7 +260,7 @@
       "compensation": null,
       "posted_at": "2026-12-01T20:47:58.460+00:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:d9821af6-5ec8-41b7-b05e-bee2d29e2f16",
@@ -289,7 +289,7 @@
       "compensation": null,
       "posted_at": "2026-11-03T20:32:13.245+00:00",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:137d7079-5630-4cd5-890e-37c3b2995f79",
@@ -318,7 +318,7 @@
       "compensation": null,
       "posted_at": "2026-09-25T15:05:02.407+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:079c71cc-2203-46da-97d2-e39a6e9eb8c9",
@@ -347,7 +347,7 @@
       "compensation": null,
       "posted_at": "2026-09-24T20:08:23.961+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:64a3a2aa-eeed-4f86-95ca-716108e507a4",
@@ -376,7 +376,7 @@
       "compensation": null,
       "posted_at": "2026-09-25T15:41:41.281+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:71962aad-4e04-4d84-b374-2dd99491f238",
@@ -405,7 +405,7 @@
       "compensation": null,
       "posted_at": "2026-07-23T19:50:39.173+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:7a47e756-3a9a-4042-b114-bf05015e011c",
@@ -436,7 +436,7 @@
       "compensation": null,
       "posted_at": "2026-10-27T22:10:33.473+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:1dc00e9e-6c83-4351-b217-c557e341f55b",
@@ -465,7 +465,7 @@
       "compensation": null,
       "posted_at": "2026-10-23T17:38:41.761+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:5fae69c6-6ffd-4a0c-8fd3-381a185d9bf6",
@@ -494,7 +494,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T19:35:58.051+00:00",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:662880be-b680-4ade-b831-0d431747eadb",
@@ -523,7 +523,7 @@
       "compensation": null,
       "posted_at": "2026-10-27T22:09:58.075+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:43741038-8827-496a-b53e-444b4630995a",
@@ -552,7 +552,7 @@
       "compensation": null,
       "posted_at": "2026-10-23T19:01:46.507+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:f8146886-3fb1-4c85-bb88-e6e8704dabce",
@@ -581,7 +581,7 @@
       "compensation": null,
       "posted_at": "2026-10-09T20:11:26.991+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:9981ea4d-1182-4458-a634-190ce0deacc9",
@@ -610,7 +610,7 @@
       "compensation": null,
       "posted_at": "2026-10-27T19:48:49.073+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:0f7fb1d7-3ef4-46ec-8716-e747faf51623",
@@ -639,7 +639,7 @@
       "compensation": null,
       "posted_at": "2026-08-18T20:49:15.178+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:horizon3ai:4d1c1e5d-ea95-4832-9fe8-597def9ead7c",
@@ -668,7 +668,7 @@
       "compensation": null,
       "posted_at": "2026-10-07T14:44:26.634+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "rippling:kion:493b4701-97e8-425e-8c68-face17b2bd52",
@@ -729,7 +729,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T17:04:12-05:00",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rise8:5316178007",
@@ -757,7 +757,7 @@
       "compensation": null,
       "posted_at": "2026-12-03T13:14:16-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rise8:4709918007",
@@ -785,7 +785,7 @@
       "compensation": null,
       "posted_at": "2026-12-01T09:16:33-05:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rise8:4359627007",
@@ -813,7 +813,7 @@
       "compensation": null,
       "posted_at": "2026-06-29T11:58:28-04:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:defenseunicorns:5291143007",
@@ -1205,7 +1205,7 @@
       "compensation": null,
       "posted_at": "2026-11-11T08:39:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:leolabsinc:4443975009",
@@ -1233,7 +1233,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T13:52:16-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:leolabsinc:4444423009",
@@ -1261,7 +1261,7 @@
       "compensation": null,
       "posted_at": "2026-11-11T08:39:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:leolabsinc:4520761009",
@@ -1289,7 +1289,7 @@
       "compensation": null,
       "posted_at": "2026-11-24T12:32:24-05:00",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:raft:6239819004",
@@ -1317,7 +1317,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T10:57:07-05:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:raft:6240549004",
@@ -1345,7 +1345,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T10:57:08-05:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:raft:6221238004",
@@ -1373,7 +1373,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T10:57:07-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:raft:6234727004",
@@ -1401,7 +1401,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T10:57:07-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:raft:6283798004",
@@ -1429,7 +1429,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T10:57:08-05:00",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:Second-Front-Systems:e75017ca-8bfb-4c2f-bdce-b0f0cc8bf4ef",
@@ -1457,7 +1457,7 @@
       "compensation": "$150K – $160K • Offers Equity • Offers Bonus",
       "posted_at": "2026-12-10T15:04:05.140+00:00",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:skylighthq:4760487005",
@@ -1485,7 +1485,7 @@
       "compensation": null,
       "posted_at": "2026-12-03T13:56:14-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:skylighthq:4747399005",
@@ -1513,7 +1513,7 @@
       "compensation": null,
       "posted_at": "2026-10-23T20:22:36-04:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:skylighthq:4746644005",
@@ -1541,7 +1541,7 @@
       "compensation": null,
       "posted_at": "2026-10-23T19:43:51-04:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:skylighthq:4761081005",
@@ -1569,7 +1569,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T16:52:20-05:00",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:vannevarlabs:5273908007",
@@ -1597,7 +1597,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T14:01:02-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:vannevarlabs:5293427007",
@@ -1625,7 +1625,7 @@
       "compensation": null,
       "posted_at": "2026-11-12T10:34:03-05:00",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:vannevarlabs:5293446007",
@@ -1653,7 +1653,7 @@
       "compensation": null,
       "posted_at": "2026-11-12T10:34:46-05:00",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:vannevarlabs:5249157007",
@@ -1681,7 +1681,7 @@
       "compensation": null,
       "posted_at": "2026-11-13T09:57:55-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:vannevarlabs:5239747007",
@@ -1709,7 +1709,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T11:06:36-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:vannevarlabs:5051042007",
@@ -1737,7 +1737,7 @@
       "compensation": null,
       "posted_at": "2026-04-29T01:01:30-04:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:1password:8008a0c9-890f-44c0-b9a7-3ef5ed26b522",
@@ -1765,7 +1765,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T18:43:25.339+00:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:1password:0a11e3df-2212-419e-a1ff-dc501fa7a084",
@@ -1793,7 +1793,7 @@
       "compensation": null,
       "posted_at": "2026-10-09T20:54:13.379+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:1password:25e52edb-3d1a-43ab-a6d1-ad2a36f0c8ee",
@@ -1821,7 +1821,7 @@
       "compensation": null,
       "posted_at": "2026-10-06T15:54:01.199+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:abnormalsecurity:8215310003",
@@ -1961,7 +1961,7 @@
       "compensation": "$170K – $215K • Offers Equity",
       "posted_at": "2026-12-16T18:01:40.966+00:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:abridge:5eaa14a4-004f-4b7a-a16c-590e67f561e7",
@@ -1989,7 +1989,7 @@
       "compensation": "$174K – $249K • Offers Equity",
       "posted_at": "2026-10-28T20:47:55.483+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:abridge:5b686c75-410b-4a3d-be8a-a3772ea70ca5",
@@ -2017,7 +2017,7 @@
       "compensation": "$185K – $240K • Offers Equity",
       "posted_at": "2026-12-07T16:29:35.300+00:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:abridge:7003bb48-1158-43ec-9c7d-2d2d437e88d5",
@@ -2045,7 +2045,7 @@
       "compensation": "$156K – $180K • Offers Equity",
       "posted_at": "2026-11-18T22:36:21.343+00:00",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:acuitymd:6281420004",
@@ -2073,7 +2073,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T13:16:16-05:00",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:acuitymd:6252967004",
@@ -2101,7 +2101,7 @@
       "compensation": null,
       "posted_at": "2026-11-12T12:31:31-05:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:acuitymd:6239875004",
@@ -2129,7 +2129,7 @@
       "compensation": null,
       "posted_at": "2026-11-23T19:44:01-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:acuitymd:6284326004",
@@ -2157,7 +2157,7 @@
       "compensation": null,
       "posted_at": "2026-12-17T13:57:46-05:00",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:adaptivesecurity:547fef33-6371-4a49-9085-5810744f95b0",
@@ -2185,7 +2185,7 @@
       "compensation": null,
       "posted_at": "2026-10-13T18:42:28.365+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:ambiencehealthcare:a8b59898-34b0-4272-83a0-d530af467004",
@@ -2213,7 +2213,7 @@
       "compensation": "$244K – $305K",
       "posted_at": "2026-03-17T05:04:27.910+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:6fe494f7-6722-4d25-bb19-52ce07a4f5ce",
@@ -2241,7 +2241,7 @@
       "compensation": "$115K – $146K • Offers Equity",
       "posted_at": "2026-10-15T20:32:40.740+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:5cf4594e-9c85-4396-9385-f91335971aa7",
@@ -2269,7 +2269,7 @@
       "compensation": "$140K – $220K • Offers Equity",
       "posted_at": "2026-08-28T13:18:43.689+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:e57d6415-b9d5-428e-8d13-a97c83249385",
@@ -2297,7 +2297,7 @@
       "compensation": "$125K – $150K • Offers Equity",
       "posted_at": "2026-11-12T19:42:39.565+00:00",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:6b3d1aa5-a987-4350-9b79-b14c6e297cdf",
@@ -2325,7 +2325,7 @@
       "compensation": "$138K – $208K • Offers Equity",
       "posted_at": "2026-10-17T00:31:29.685+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:c32e57cd-9787-4e1a-a9e9-d6cf8b45a44b",
@@ -2353,7 +2353,7 @@
       "compensation": "$180K – $220K",
       "posted_at": "2026-10-08T17:45:44.912+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:aa4c40d9-500f-42a7-b03a-f94bd42955fb",
@@ -2381,7 +2381,7 @@
       "compensation": "$222K – $308K • Offers Equity",
       "posted_at": "2026-10-14T16:23:19.458+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:6e43c9d2-0cf7-44c3-8cac-0339f1386724",
@@ -2409,7 +2409,7 @@
       "compensation": "$197K – $252K • Offers Equity",
       "posted_at": "2026-10-14T16:24:58.442+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:5a3658a5-39e3-42ad-9c2a-f5e4bfc23da3",
@@ -2437,7 +2437,7 @@
       "compensation": "$198.3K – $238K • Offers Equity",
       "posted_at": "2026-07-09T03:31:26.022+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:129325ce-77e6-4d2a-a24a-6726acb53749",
@@ -2465,7 +2465,7 @@
       "compensation": "$151K – $258K • Offers Equity",
       "posted_at": "2026-07-29T17:49:20.262+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:3036d5f2-5723-4ffb-8599-269435b35200",
@@ -2493,7 +2493,7 @@
       "compensation": "$140K – $160K • Offers Equity",
       "posted_at": "2026-08-22T00:47:30.444+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:4e7b038e-6c5d-4735-8bef-d8425b6985e3",
@@ -2521,7 +2521,7 @@
       "compensation": "$150K – $210K • Offers Equity",
       "posted_at": "2026-04-09T14:22:34.729+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:d8c0cc96-71cc-49da-b132-6dcdb58b9156",
@@ -2549,7 +2549,7 @@
       "compensation": "$200K – $250K • Offers Equity",
       "posted_at": "2026-07-08T18:29:50.088+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:566714d0-5a25-4680-9d51-d6eaca520635",
@@ -2577,7 +2577,7 @@
       "compensation": "$151.7K – $231.9K",
       "posted_at": "2026-10-09T17:46:08.886+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:f9926b5d-475a-42cc-bd6e-f39bae5d26a8",
@@ -2605,7 +2605,7 @@
       "compensation": "$175K – $250K • Offers Equity",
       "posted_at": "2026-11-03T23:14:36.796+00:00",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:84cd980d-ad01-4738-9cc8-ddc53d64f71d",
@@ -2633,7 +2633,7 @@
       "compensation": "$120K – $252K",
       "posted_at": "2026-08-14T00:37:29.917+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:33f86ea0-2506-4f7a-93c0-81086bbcf7e4",
@@ -2661,7 +2661,7 @@
       "compensation": "$93K – $108K • Offers Equity",
       "posted_at": "2026-09-24T23:17:57.108+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:157089b3-4d1f-4e24-b7c9-9909b992640c",
@@ -2689,7 +2689,7 @@
       "compensation": "$160K – $235K • Offers Equity",
       "posted_at": "2026-11-06T20:49:40.028+00:00",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:4eb54d3e-1528-416d-bed7-22cd2a79f03d",
@@ -2717,7 +2717,7 @@
       "compensation": "$190K – $260K • Offers Equity",
       "posted_at": "2026-10-06T15:43:38.480+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:0101ab30-af4e-44b3-8242-ae465936cc68",
@@ -2745,7 +2745,7 @@
       "compensation": "$185K – $260K",
       "posted_at": "2026-10-06T15:42:10.215+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:2d3fd355-9a70-4b15-893a-2ce719054d0b",
@@ -2773,7 +2773,7 @@
       "compensation": "$151K – $193.8K • Offers Equity",
       "posted_at": "2026-08-03T21:23:13.098+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:1a123456-a863-4c06-a5e1-95d3b40ac99f",
@@ -2801,7 +2801,7 @@
       "compensation": "$154K – $230K • Offers Equity",
       "posted_at": "2026-02-10T21:11:21.755+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:ae5031f6-c041-47e4-961c-7ff138bb3108",
@@ -2829,7 +2829,7 @@
       "compensation": "$175K – $275K",
       "posted_at": "2026-03-28T00:01:32.776+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:981054d6-d6d9-4553-9db8-38e56939d3b8",
@@ -2857,7 +2857,7 @@
       "compensation": "$126K – $250K",
       "posted_at": "2026-03-25T15:07:08.274+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:2ab12242-c0a8-4b39-9f16-0acfd5cb26e5",
@@ -2885,7 +2885,7 @@
       "compensation": "$115K – $222K",
       "posted_at": "2026-02-23T19:13:04.011+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:4308e255-6028-4160-a3ac-40f035d3f4b5",
@@ -2913,7 +2913,7 @@
       "compensation": "$179K – $240K • Offers Equity",
       "posted_at": "2026-07-20T21:31:45.084+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:c9dc10c9-a3e5-4e21-b10d-7514e095e5f1",
@@ -2941,7 +2941,7 @@
       "compensation": "$115K – $222K • Offers Equity",
       "posted_at": "2026-09-01T22:30:31.802+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:5df3e287-b422-4ff1-88d6-a1064dc444b0",
@@ -2969,7 +2969,7 @@
       "compensation": "$115K – $222K • Offers Equity",
       "posted_at": "2026-07-24T23:49:05.177+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:e10dc74a-12f8-42a3-94db-cf7e7ace9f61",
@@ -2997,7 +2997,7 @@
       "compensation": "$115K – $146K • Offers Equity",
       "posted_at": "2026-09-22T16:26:58.439+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:applied:306f7bf2-12a5-489d-bd7a-f5a4e4185e7e",
@@ -3025,7 +3025,7 @@
       "compensation": "$95K – $105K • Offers Equity",
       "posted_at": "2026-11-20T22:22:37.933+00:00",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:brinc:c581ceaf-2ffd-4b3c-9e19-1c96d842679a",
@@ -3053,7 +3053,7 @@
       "compensation": "$142K – $250K • Offers Equity",
       "posted_at": "2026-09-29T22:23:59.947+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:brinc:70da9956-a4b7-4b75-9fe0-3498683624da",
@@ -3081,7 +3081,7 @@
       "compensation": "$145K – $245K • Offers Equity",
       "posted_at": "2026-04-03T17:58:31.458+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:brinc:ae10f9da-6919-449e-b19c-b0a3f0a3ad2c",
@@ -3109,7 +3109,7 @@
       "compensation": "$102K – $158K • Offers Equity",
       "posted_at": "2026-11-13T00:11:27.959+00:00",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:brinc:1aded6d5-6978-46b9-877c-b3c524ca7d39",
@@ -3137,7 +3137,7 @@
       "compensation": "$154K – $191K • Offers Equity",
       "posted_at": "2026-09-28T17:38:06.910+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:brinc:0e187504-1214-4c99-8249-115d6fd6d2bf",
@@ -3165,7 +3165,7 @@
       "compensation": "$150K – $190K • Offers Equity",
       "posted_at": "2026-11-13T00:24:37.611+00:00",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:bayesianhealth:afb98055-5ebe-43a2-b319-ea0936a3b921",
@@ -3193,7 +3193,7 @@
       "compensation": null,
       "posted_at": "2026-04-27T15:56:40.803+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:candidhealth:a406ec65-85ac-4403-9943-1a9ce68d209f",
@@ -3221,7 +3221,7 @@
       "compensation": null,
       "posted_at": "2026-10-06T16:42:18.789+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:candidhealth:23e88d6b-b9ff-4033-97d5-1e9e42958a66",
@@ -3249,7 +3249,7 @@
       "compensation": null,
       "posted_at": "2026-06-15T17:30:38.606+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:candidhealth:6069a620-e0ca-45d1-b066-b99859e88f53",
@@ -3277,7 +3277,7 @@
       "compensation": null,
       "posted_at": "2026-11-28T16:24:23.814+00:00",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:candidhealth:c1474396-cd2a-480a-b6ff-df10a4a044a0",
@@ -3305,7 +3305,7 @@
       "compensation": null,
       "posted_at": "2026-05-28T18:22:42.784+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:candidhealth:6695d8d8-54ee-4acf-9bd9-7d3e05264e51",
@@ -3333,7 +3333,7 @@
       "compensation": null,
       "posted_at": "2026-08-24T16:01:49.609+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:candidhealth:879a6a94-b522-4e6f-96d5-21badf82d69e",
@@ -3361,7 +3361,7 @@
       "compensation": null,
       "posted_at": "2026-05-28T18:22:47.408+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:candidhealth:1f6fd3be-7761-4031-a940-68cd5c3b0162",
@@ -3389,7 +3389,7 @@
       "compensation": null,
       "posted_at": "2026-07-22T15:48:42.346+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:censys:8982830002",
@@ -3417,7 +3417,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T21:07:12-05:00",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:censys:8731027002",
@@ -3445,7 +3445,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T22:01:09-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:censys:8983324002",
@@ -3473,7 +3473,7 @@
       "compensation": null,
       "posted_at": "2026-12-17T13:35:53-05:00",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:chainguard:4649103006",
@@ -3502,7 +3502,7 @@
       "compensation": null,
       "posted_at": "2026-11-30T16:15:47-05:00",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:chainguard:4712509006",
@@ -3531,7 +3531,7 @@
       "compensation": null,
       "posted_at": "2026-11-04T14:47:38-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:chainguard:4720603006",
@@ -3560,7 +3560,7 @@
       "compensation": null,
       "posted_at": "2026-11-05T10:40:19-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:chainguard:4729544006",
@@ -3589,7 +3589,7 @@
       "compensation": null,
       "posted_at": "2026-11-16T11:38:09-05:00",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:chainguard:4730756006",
@@ -3618,7 +3618,7 @@
       "compensation": null,
       "posted_at": "2026-12-03T14:53:06-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8406907",
@@ -3646,7 +3646,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T12:35:27-05:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8242481",
@@ -3674,17 +3674,17 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
-      "id": "greenhouse:cloudflare:8502417",
+      "id": "greenhouse:cloudflare:8502397",
       "title": "Intern Program Manager (12 month contract)",
       "company": "Cloudflare",
       "company_tier": "standard",
       "industries": [
         "cybersecurity"
       ],
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
       "source_ats": "greenhouse",
       "priority": 3,
       "umbrellas": [
@@ -3697,12 +3697,12 @@
       "location": "Hybrid",
       "remote": false,
       "department": "People & Places",
-      "description_html": "<div class=\"content-intro\"><h3>About Us</h3>\n<p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p>\n<p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><h1>Intern Program Manager (12 month contract)</h1>\n<p><strong>Available Location:</strong> Lisbon, Portugal</p>\n<h3><strong>About the Role</strong></h3>\n<p>At Cloudflare, we're on a mission to build a better Internet, and that starts with building an exceptional team. We're rapidly expanding our University and Early Talent Recruiting efforts, and we're looking for a passionate and strategic University Recruiter to help us find, attract, and hire the best emerging talent globally.</p>\n<p>We are seeking a proactive, people-centric <strong>Intern Program Manager</strong> to drive our global internship experience from end to end. Working alongside our University Recruiting team, you will shape an extraordinary, inclusive journey for early talent. As the primary champion for interns and their managers, you will curate memorable program experiences, foster an inclusive community, and ensure seamless operational execution across all participating locations.</p>\n<p>At the intersection of program strategy, HR business partnership, and campus engagement, this multi-faceted role collaborates across People Operations, IT, Workplace, Legal, Security, and executive leadership to ensure our interns are empowered to contribute meaningfully from day one.</p>\n<h3><strong>What You'll Do</strong></h3>\n<ul>\n<li><strong>Lead the in-person intern experience:</strong> Serve as the champion and primary touchpoint for our intern cohorts. Design and deliver an engaging program calendar featuring executive fireside chats, technical speaker series, community outreach initiatives, interactive social events, and capstone project showcases.</li>\n<li><strong>Own end-to-end program lifecycle:</strong> Oversee the complete intern journey from pre-boarding orientation to impactful offboarding. Equip managers and mentors with robust training, toolkits, and ongoing guidance to ensure successful cohort enablement and career growth.</li>\n<li><strong>Drive HR business partnership:</strong> Act as a trusted advisor for interns and leadership alike. Provide empathetic, confidential support for employee relations and performance coaching, while collaborating with cross-functional HR business partners.</li>\n<li><strong>Collaborate cross-functionally for seamless execution:</strong> Align cross-departmental teams—including IT, Payroll, Workplace, Security, and Legal—to streamline onboarding logistics, hardware delivery, housing support, and workspace planning.</li>\n<li><strong>Ensure compliance and operational excellence:</strong> Maintain robust data integrity across Workday systems and safeguard compliance with global employment laws, immigration regulations, and organizational policies.</li>\n<li><strong>Manage intern conversions and extensions: </strong>Oversee the end-to-end evaluation, offer generation, and administrative workflow for converting interns to full-time roles or processing program extensions.</li>\n<li><strong>Drive data-informed continuous improvement:</strong> Establish feedback loops and analyze key metrics around cohort satisfaction, retention, and conversion rates to continuously innovate and scale our early talent initiatives using modern automation tools.</li>\n<li><strong>Support recruiting and campus engagement:</strong> Partner with University Recruiters on strategic office events, career fairs, hackathons, and major industry conferences such as Grace Hopper and AfroTech. Cultivate strong relationships with target university partner networks to attract diverse talent.</li>\n<li><strong>Elevate early talent employer branding:</strong> Showcase the Cloudflare intern experience through compelling stories, campus ambassador initiatives, and strategic employer brand campaigns across modern channels.</li>\n</ul>\n<h3><strong>Examples of desirable skills, knowledge and experience</strong></h3>\n<ul>\n<li>5+ years of experience in program management, early talent/university recruiting, or HR business partnering within a fast-paced environment.</li>\n<li>Proven track record of designing, scaling, or managing successful internship or early-career developmental programs within technology organizations.</li>\n<li>Demonstrated ability to drive program innovations and measurable business outcomes across complex organization structures.</li>\n<li>Experience using AI tools to automate program operations, communications or reporting; Data-informed approach, leveraging analytical tools to translate metrics into actionable program enhancements.</li>\n<li>Exceptional organizational skills with a proven aptitude for managing simultaneous workstreams, tight deadlines, and diverse stakeholder groups.</li>\n<li>High emotional intelligence (EQ) and relationship-building capabilities, with strong judgment and discretion when handling sensitive topics.</li>\n<li>Available to work on-site in Austin office 3x/week during key program periods throughout the year, and travel up to 20% for local events,&nbsp; campus engagement and industry conferences.</li>\n</ul>\n<h3><strong>Bonus Points</strong></h3>\n<ul>\n<li>Experience with Handshake, Workday, Greenhouse or Zendesk.</li>\n<li>Experience building intern programs from scratch or scaling them across several locations or regions.</li>\n<li>Existing relationships with university career centers, faculty or student organizations.</li>\n<li>Experience with social media or ambassador programs that build an employer brand.</li>\n</ul><div class=\"content-conclusion\"><h3>What Makes Cloudflare Special?</h3>\n<p><span style=\"font-weight: 400;\">We’re not just a highly ambitious, large-scale technology company. We’re a highly ambitious, large-scale technology company with a soul. Fundamental to our mission to help build a better Internet is protecting the free and open Internet.</span></p>\n<p><a href=\"https://blog.cloudflare.com/protecting-free-expression-online/\"><strong>Project Galileo</strong></a><span style=\"font-weight: 400;\">: Since 2014, we've equipped more than 2,400 journalism and civil society organizations in 111 countries with powerful tools to defend themselves against attacks that would otherwise censor their work, technology already used by Cloudflare’s enterprise customers--at no cost.</span></p>\n<p><strong><a href=\"https://www.cloudflare.com/athenian/\">Athenian Project</a></strong><span style=\"font-weight: 400;\">: In 2017, we created the Athenian Project to ensure that state and local governments have the highest level of protection and reliability for free, so that their constituents have access to election information and voter registration. Since the project, we've provided services to more than 425 local government election websites in 33 states.</span></p>\n<p><a href=\"https://1.1.1.1/\"><strong>1.1.1.1</strong></a><span style=\"font-weight: 400;\">: We released</span><a href=\"https://1.1.1.1/\"> <span style=\"font-weight: 400;\">1.1.1.1</span></a><span style=\"font-weight: 400;\"> to help fix the foundation of the Internet by building a faster, more secure and privacy-centric public DNS resolver. This is available publicly for everyone to use - it is the first consumer-focused service Cloudflare has ever released. Here’s the deal - we don’t store client IP addresses never, ever. We will continue to abide by our</span><a href=\"https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver\"> privacy commitment</a><span style=\"font-weight: 400;\"> and ensure that no user data is sold to advertisers or used to target consumers.</span></p>\n<p><span style=\"font-weight: 400;\">Sound like something you’d like to be a part of? We’d love to hear from you!</span></p>\n<p><span style=\"font-weight: 400;\">Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&nbsp; More details about this will be available at that stage of the interview process.</span></p>\n<p><span style=\"font-weight: 400;\">This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations. Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these U.S. export laws without sponsorship for an export license.</span></p>\n<p><span style=\"font-weight: 400;\">Cloudflare is proud to be an equal opportunity employer. &nbsp;We are committed to providing equal employment opportunity for all people and place great value in both diversity and inclusiveness. &nbsp;All qualified applicants will be considered for employment without regard to their, or any other person's, perceived or actual</span> <span style=\"font-weight: 400;\">race, color, religion, sex, gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship, age, physical or mental disability, medical condition, family care status, or any other basis protected by law. </span><span style=\"font-weight: 400;\">We are an AA/Veterans/Disabled Employer.</span></p>\n<p><span style=\"font-weight: 400;\">Cloudflare provides reasonable accommodations to qualified individuals with disabilities. &nbsp;Please tell us if you require a reasonable accommodation to apply for a job. Examples of reasonable accommodations include, but are not limited to, changing the application process, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment. &nbsp;If you require a reasonable accommodation to apply for a job, please contact us via e-mail at </span><span style=\"font-weight: 400;\">hr@cloudflare.com</span><span style=\"font-weight: 400;\"> or via mail at 101 Townsend St. San Francisco, CA 94107.</span></p></div>",
+      "description_html": "<div class=\"content-intro\"><h3>About Us</h3>\n<p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p>\n<p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><h1>Intern Program Manager (12 month contract)</h1>\n<p><strong>Available Location:</strong> Austin, TX</p>\n<h3><strong>About the Role</strong></h3>\n<p>At Cloudflare, we're on a mission to build a better Internet, and that starts with building an exceptional team. We're rapidly expanding our University and Early Talent Recruiting efforts, and we're looking for a passionate and strategic University Recruiter to help us find, attract, and hire the best emerging talent globally.</p>\n<p>We are seeking a proactive, people-centric <strong>Intern Program Manager</strong> to drive our global internship experience from end to end. Working alongside our University Recruiting team, you will shape an extraordinary, inclusive journey for early talent. As the primary champion for interns and their managers, you will curate memorable program experiences, foster an inclusive community, and ensure seamless operational execution across all participating locations.</p>\n<p>At the intersection of program strategy, HR business partnership, and campus engagement, this multi-faceted role collaborates across People Operations, IT, Workplace, Legal, Security, and executive leadership to ensure our interns are empowered to contribute meaningfully from day one.</p>\n<h3><strong>What You'll Do</strong></h3>\n<ul>\n<li><strong>Lead the in-person intern experience:</strong> Serve as the champion and primary touchpoint for our intern cohorts. Design and deliver an engaging program calendar featuring executive fireside chats, technical speaker series, community outreach initiatives, interactive social events, and capstone project showcases.</li>\n<li><strong>Own end-to-end program lifecycle:</strong> Oversee the complete intern journey from pre-boarding orientation to impactful offboarding. Equip managers and mentors with robust training, toolkits, and ongoing guidance to ensure successful cohort enablement and career growth.</li>\n<li><strong>Drive HR business partnership:</strong> Act as a trusted advisor for interns and leadership alike. Provide empathetic, confidential support for employee relations and performance coaching, while collaborating with cross-functional HR business partners.</li>\n<li><strong>Collaborate cross-functionally for seamless execution:</strong> Align cross-departmental teams—including IT, Payroll, Workplace, Security, and Legal—to streamline onboarding logistics, hardware delivery, housing support, and workspace planning.</li>\n<li><strong>Ensure compliance and operational excellence:</strong> Maintain robust data integrity across Workday systems and safeguard compliance with global employment laws, immigration regulations (including CPT/OPT/J-1 protocols), and organizational policies.</li>\n<li><strong>Manage intern conversions and extensions: </strong>Oversee the end-to-end evaluation, offer generation, and administrative workflow for converting interns to full-time roles or processing program extensions.</li>\n<li><strong>Drive data-informed continuous improvement:</strong> Establish feedback loops and analyze key metrics around cohort satisfaction, retention, and conversion rates to continuously innovate and scale our early talent initiatives using modern automation tools.</li>\n<li><strong>Support recruiting and campus engagement:</strong> Partner with University Recruiters on strategic office events, career fairs, hackathons, and major industry conferences such as Grace Hopper and AfroTech. Cultivate strong relationships with target university partner networks to attract diverse talent.</li>\n<li><strong>Elevate early talent employer branding:</strong> Showcase the Cloudflare intern experience through compelling stories, campus ambassador initiatives, and strategic employer brand campaigns across modern channels.</li>\n</ul>\n<h3>Examples of desirable skills, knowledge and experience</h3>\n<ul>\n<li>5+ years of experience in program management, early talent/university recruiting, or HR business partnering within a fast-paced environment.</li>\n<li>Proven track record of designing, scaling, or managing successful internship or early-career developmental programs within technology organizations.</li>\n<li>Demonstrated ability to drive program innovations and measurable business outcomes across complex organization structures.</li>\n<li>Experience using AI tools to automate program operations, communications or reporting; Data-informed approach, leveraging analytical tools to translate metrics into actionable program enhancements.</li>\n<li>Exceptional organizational skills with a proven aptitude for managing simultaneous workstreams, tight deadlines, and diverse stakeholder groups.</li>\n<li>High emotional intelligence (EQ) and relationship-building capabilities, with strong judgment and discretion when handling sensitive topics.</li>\n<li>Available to work on-site in Austin office 3x/week during key program periods throughout the year, and travel up to 20% for local events,&nbsp; campus engagement and industry conferences.</li>\n</ul>\n<h3>Bonus Points</h3>\n<ul>\n<li>Experience with Handshake, Workday, Greenhouse or Zendesk.</li>\n<li>Experience building intern programs from scratch or scaling them across several locations or regions.</li>\n<li>Existing relationships with university career centers, faculty or student organizations.</li>\n<li>Experience with social media or ambassador programs that build an employer brand.</li>\n</ul><div class=\"content-conclusion\"><h3>What Makes Cloudflare Special?</h3>\n<p><span style=\"font-weight: 400;\">We’re not just a highly ambitious, large-scale technology company. We’re a highly ambitious, large-scale technology company with a soul. Fundamental to our mission to help build a better Internet is protecting the free and open Internet.</span></p>\n<p><a href=\"https://blog.cloudflare.com/protecting-free-expression-online/\"><strong>Project Galileo</strong></a><span style=\"font-weight: 400;\">: Since 2014, we've equipped more than 2,400 journalism and civil society organizations in 111 countries with powerful tools to defend themselves against attacks that would otherwise censor their work, technology already used by Cloudflare’s enterprise customers--at no cost.</span></p>\n<p><strong><a href=\"https://www.cloudflare.com/athenian/\">Athenian Project</a></strong><span style=\"font-weight: 400;\">: In 2017, we created the Athenian Project to ensure that state and local governments have the highest level of protection and reliability for free, so that their constituents have access to election information and voter registration. Since the project, we've provided services to more than 425 local government election websites in 33 states.</span></p>\n<p><a href=\"https://1.1.1.1/\"><strong>1.1.1.1</strong></a><span style=\"font-weight: 400;\">: We released</span><a href=\"https://1.1.1.1/\"> <span style=\"font-weight: 400;\">1.1.1.1</span></a><span style=\"font-weight: 400;\"> to help fix the foundation of the Internet by building a faster, more secure and privacy-centric public DNS resolver. This is available publicly for everyone to use - it is the first consumer-focused service Cloudflare has ever released. Here’s the deal - we don’t store client IP addresses never, ever. We will continue to abide by our</span><a href=\"https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver\"> privacy commitment</a><span style=\"font-weight: 400;\"> and ensure that no user data is sold to advertisers or used to target consumers.</span></p>\n<p><span style=\"font-weight: 400;\">Sound like something you’d like to be a part of? We’d love to hear from you!</span></p>\n<p><span style=\"font-weight: 400;\">Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&nbsp; More details about this will be available at that stage of the interview process.</span></p>\n<p><span style=\"font-weight: 400;\">This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations. Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these U.S. export laws without sponsorship for an export license.</span></p>\n<p><span style=\"font-weight: 400;\">Cloudflare is proud to be an equal opportunity employer. &nbsp;We are committed to providing equal employment opportunity for all people and place great value in both diversity and inclusiveness. &nbsp;All qualified applicants will be considered for employment without regard to their, or any other person's, perceived or actual</span> <span style=\"font-weight: 400;\">race, color, religion, sex, gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship, age, physical or mental disability, medical condition, family care status, or any other basis protected by law. </span><span style=\"font-weight: 400;\">We are an AA/Veterans/Disabled Employer.</span></p>\n<p><span style=\"font-weight: 400;\">Cloudflare provides reasonable accommodations to qualified individuals with disabilities. &nbsp;Please tell us if you require a reasonable accommodation to apply for a job. Examples of reasonable accommodations include, but are not limited to, changing the application process, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment. &nbsp;If you require a reasonable accommodation to apply for a job, please contact us via e-mail at </span><span style=\"font-weight: 400;\">hr@cloudflare.com</span><span style=\"font-weight: 400;\"> or via mail at 101 Townsend St. San Francisco, CA 94107.</span></p></div>",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-18T20:01:42-05:00",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "posted_at": "2026-12-18T20:01:22-05:00",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8243552",
@@ -3730,7 +3730,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8274790",
@@ -3758,7 +3758,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8332008",
@@ -3786,7 +3786,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8328914",
@@ -3814,7 +3814,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8406966",
@@ -3842,7 +3842,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T12:35:11-05:00",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8349301",
@@ -3870,7 +3870,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T11:28:45-05:00",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8099018",
@@ -3898,7 +3898,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T00:02:49-05:00",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8256332",
@@ -3926,7 +3926,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:7629805",
@@ -3954,7 +3954,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8042034",
@@ -3982,7 +3982,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8221248",
@@ -4010,7 +4010,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8406944",
@@ -4038,7 +4038,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8346327",
@@ -4066,7 +4066,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T00:02:50-05:00",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8336559",
@@ -4096,7 +4096,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8487231",
@@ -4124,7 +4124,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T06:08:22-05:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8166601",
@@ -4152,7 +4152,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8493747",
@@ -4180,7 +4180,7 @@
       "compensation": null,
       "posted_at": "2026-12-17T04:52:39-05:00",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8487837",
@@ -4208,7 +4208,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T06:40:55-05:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8365223",
@@ -4236,7 +4236,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8370842",
@@ -4264,7 +4264,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T00:02:51-05:00",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8164269",
@@ -4292,7 +4292,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T10:31:09-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8396130",
@@ -4320,7 +4320,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8187634",
@@ -4348,7 +4348,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8312254",
@@ -4376,7 +4376,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T16:06:30-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8262000",
@@ -4404,7 +4404,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8234073",
@@ -4432,7 +4432,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T01:44:22-05:00",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8312256",
@@ -4460,7 +4460,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T16:06:30-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8264687",
@@ -4488,7 +4488,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8239323",
@@ -4516,7 +4516,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8248873",
@@ -4544,7 +4544,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8384330",
@@ -4572,7 +4572,7 @@
       "compensation": null,
       "posted_at": "2026-12-12T15:24:08-05:00",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8438792",
@@ -4600,7 +4600,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:24:15-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cloudflare:8499944",
@@ -4628,7 +4628,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T20:00:42-05:00",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:commure:1471c8b0-390b-4467-8183-820c97f5081a",
@@ -4656,7 +4656,7 @@
       "compensation": "$66.3K – $75K • Offers Equity",
       "posted_at": "2026-12-10T20:40:46.449+00:00",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:commure:b8d40cf3-3bde-4aec-a2a9-ded988ab128f",
@@ -4684,7 +4684,7 @@
       "compensation": "$170K – $230K",
       "posted_at": "2026-10-28T17:18:03.156+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:commure:8134d3bd-9fcc-452a-96ed-4890a2de2e65",
@@ -4712,7 +4712,7 @@
       "compensation": "$170K – $198K • Offers Equity",
       "posted_at": "2026-11-13T22:35:39.471+00:00",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:commure:230aba3f-d905-45a9-8d38-a05716e9fbbf",
@@ -4740,7 +4740,7 @@
       "compensation": "$175K – $215K • Offers Equity",
       "posted_at": "2026-11-24T17:50:39.203+00:00",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:commure:8082621e-ac9c-4391-a24e-466b55751f84",
@@ -4768,7 +4768,7 @@
       "compensation": "$209K – $236K • Offers Equity",
       "posted_at": "2026-10-20T17:18:08.836+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:commure:16bcd9c8-87ea-456b-b371-e61b79ec916f",
@@ -4796,7 +4796,7 @@
       "compensation": "$214K – $246K • Offers Equity",
       "posted_at": "2026-11-19T17:37:12.385+00:00",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:corelight:8434983",
@@ -4824,7 +4824,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T12:19:07-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:corelight:8369707",
@@ -4852,7 +4852,7 @@
       "compensation": null,
       "posted_at": "2026-11-16T14:04:30-05:00",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:cribl:6279764004",
@@ -4992,7 +4992,7 @@
       "compensation": "$130K – $275K • Offers Equity",
       "posted_at": "2026-08-12T14:23:42.629+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:doppel:310cd23d-c29c-432c-a28a-de483a73dd25",
@@ -5020,7 +5020,7 @@
       "compensation": "$270K – $330K • Offers Equity",
       "posted_at": "2026-12-01T23:58:10.220+00:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:doppel:de977d6f-43f4-4b20-9296-0ce052baac3c",
@@ -5048,7 +5048,7 @@
       "compensation": "$150K – $300K • Offers Equity",
       "posted_at": "2026-10-12T06:18:38.424+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:doppel:fa3bec7c-fd34-473e-809b-910e12796ad3",
@@ -5076,7 +5076,7 @@
       "compensation": "$120K – $160K • Offers Equity",
       "posted_at": "2026-09-23T22:27:31.981+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:elroyair:f1b5fc2f-7bcb-41be-b11d-aafdf09c9a8e",
@@ -5104,7 +5104,7 @@
       "compensation": null,
       "posted_at": "2026-10-19T19:59:34.145000+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:endorlabs:4750919005",
@@ -5132,7 +5132,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T14:02:03-05:00",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:endorlabs:4746734005",
@@ -5160,7 +5160,7 @@
       "compensation": null,
       "posted_at": "2026-11-30T17:45:41-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:endorlabs:4760685005",
@@ -5188,7 +5188,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T19:48:51-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:fastly:8431214",
@@ -5216,7 +5216,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T12:53:57-05:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:fastly:8220907",
@@ -5244,7 +5244,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T12:53:57-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:fastly:8443426",
@@ -5272,7 +5272,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T12:53:57-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:fastly:8237553",
@@ -5300,7 +5300,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T12:53:57-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:fastly:8079946",
@@ -5328,7 +5328,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T12:53:57-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:fastly:8465421",
@@ -5356,7 +5356,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T12:53:57-05:00",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:fastly:8499644",
@@ -5384,7 +5384,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T13:45:45-05:00",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:galvanick:3a2537c3-adaf-459f-b280-5990e2b0f1a6",
@@ -5412,7 +5412,7 @@
       "compensation": null,
       "posted_at": "2026-01-07T00:33:53.979000+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:garnerhealth:6105276004",
@@ -5440,7 +5440,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T17:31:22-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:garnerhealth:6200765004",
@@ -5468,7 +5468,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T16:27:56-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:garnerhealth:6115981004",
@@ -5496,7 +5496,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T17:31:22-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:garnerhealth:6109854004",
@@ -5524,7 +5524,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T17:31:22-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:garnerhealth:6261236004",
@@ -5552,7 +5552,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T17:31:22-05:00",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:garnerhealth:6278421004",
@@ -5580,7 +5580,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T17:31:22-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:Gray Swan AI:3d7e2604-92c1-4c93-b168-0683ed2990d1",
@@ -5608,7 +5608,7 @@
       "compensation": "$160K – $257K • Offers Equity • Offers Bonus",
       "posted_at": "2026-09-29T18:35:34.158+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:Gray Swan AI:13a9f3c3-68ee-4c3a-b1fc-8a3ee617fca8",
@@ -5636,7 +5636,7 @@
       "compensation": "$165K – $205K • Offers Equity • Offers Bonus",
       "posted_at": "2026-12-14T14:57:03.823+00:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:Gray Swan AI:6ffe05e0-8b6d-40e1-9d57-ada14010167e",
@@ -5664,7 +5664,7 @@
       "compensation": "$122.5K – $185K • Offers Equity • Offers Bonus",
       "posted_at": "2026-10-16T19:06:01.382+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:hackerone:458ddfb9-fe92-45f2-bd96-0de37488ed25",
@@ -5692,7 +5692,7 @@
       "compensation": "$200K – $256K • Offers Equity",
       "posted_at": "2026-10-27T21:06:18.727+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:harmattan-ai:c8ad9831-9ed5-418b-969c-8600a619bb39",
@@ -5720,7 +5720,7 @@
       "compensation": null,
       "posted_at": "2026-12-03T19:56:26.906+00:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:harmattan-ai:8aeeb96f-70b1-4bb1-a03a-05611683d7a9",
@@ -5748,7 +5748,7 @@
       "compensation": null,
       "posted_at": "2026-12-02T15:37:28.827+00:00",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:harmattan-ai:8050180e-047d-4b10-af6f-d4a33d8ba21f",
@@ -5776,7 +5776,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T14:04:07.269+00:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:harmattan-ai:aa4064fd-08c9-4122-91d9-bf4537fb2439",
@@ -5804,7 +5804,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T09:05:59.807+00:00",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:harmattan-ai:2cea1d14-5417-4e06-9e5f-8b3833683dcb",
@@ -5832,7 +5832,7 @@
       "compensation": null,
       "posted_at": "2026-12-03T20:03:24.530+00:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:havocai:fd34fbfc-1ee7-4c48-8eb0-cc6bafc47fce",
@@ -5860,7 +5860,7 @@
       "compensation": "$140K – $185K • Offers Equity",
       "posted_at": "2026-12-14T15:54:46.547+00:00",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:healthleap:c68a437b-dd8a-4e14-9b4e-d6229951d0aa",
@@ -5888,7 +5888,7 @@
       "compensation": "$175K – $275K • Offers Equity",
       "posted_at": "2026-05-05T22:07:24.931+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:healthleap:f84a1776-ae77-4e01-8aea-10cdf441822a",
@@ -5916,7 +5916,7 @@
       "compensation": "$180K – $250K • Offers Equity",
       "posted_at": "2026-11-03T03:09:53.759+00:00",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:hellopatient:01134b55-bbf6-47e7-8402-0a702aeb9128",
@@ -5944,7 +5944,7 @@
       "compensation": "$110K – $145K • Offers Equity",
       "posted_at": "2026-11-11T16:29:44.251+00:00",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:hellopatient:aefdc89b-62b1-42dc-9ef5-d22342ca65bf",
@@ -5972,7 +5972,7 @@
       "compensation": "$110K – $145K • Offers Equity",
       "posted_at": "2026-11-11T16:29:51.962+00:00",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:helsing:4953562101",
@@ -6000,7 +6000,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T04:30:39-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:helsing:4953565101",
@@ -6028,7 +6028,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T04:30:39-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:huntress:8226989003",
@@ -6056,7 +6056,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T13:25:06-05:00",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:huntress:8015561003",
@@ -6084,7 +6084,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T14:53:00-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:includedhealth:f19450cf-6a33-4129-862e-7c3382bb78c6",
@@ -6112,7 +6112,7 @@
       "compensation": null,
       "posted_at": "2026-12-04T23:38:59.651000+00:00",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:keepersecurity:4450928009",
@@ -6140,7 +6140,7 @@
       "compensation": null,
       "posted_at": "2026-12-01T18:18:54-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:kitware:131535ab-7059-448c-bf96-0b2137008f57",
@@ -6168,7 +6168,7 @@
       "compensation": null,
       "posted_at": "2026-02-09T12:17:09.086000+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:kitware:2b798a3f-0c54-4ff9-8c3f-3d5144706939",
@@ -6196,7 +6196,7 @@
       "compensation": null,
       "posted_at": "2026-02-09T12:15:09.638000+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:komodohealth:8970672002",
@@ -6224,7 +6224,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T10:52:48-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:komodohealth:8546790002",
@@ -6252,7 +6252,7 @@
       "compensation": null,
       "posted_at": "2026-12-09T10:52:48-05:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:lyrahealth:655a5c06-a0d4-4f37-a255-34316613aa2a",
@@ -6280,7 +6280,7 @@
       "compensation": null,
       "posted_at": "2026-05-26T20:25:34.554000+00:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:lyrahealth:12b44bca-f78d-45c7-9dad-5bb7c45103a2",
@@ -6308,7 +6308,7 @@
       "compensation": null,
       "posted_at": "2026-07-30T17:30:15.251000+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:lyrahealth:d33ddfed-8c69-4e29-966b-0e190190cd6a",
@@ -6336,7 +6336,7 @@
       "compensation": null,
       "posted_at": "2026-06-09T21:41:55.258000+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:lyrahealth:4bfc8403-7569-44ae-9f6c-3e8763b3295e",
@@ -6364,7 +6364,7 @@
       "compensation": null,
       "posted_at": "2026-11-13T17:41:17.744000+00:00",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:lyrahealth:7b292bd9-545c-474c-b4fa-0593b6ef44e3",
@@ -6392,7 +6392,7 @@
       "compensation": null,
       "posted_at": "2026-08-08T20:42:15.294000+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:lyrahealth:d4806b14-3818-4aca-af97-96bb88dd0b4c",
@@ -6420,7 +6420,7 @@
       "compensation": null,
       "posted_at": "2026-08-08T20:57:06.268000+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:machindustries:4488055009",
@@ -6448,7 +6448,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T17:11:26-05:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:machindustries:4385342009",
@@ -6476,7 +6476,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T17:11:26-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:machindustries:4464396009",
@@ -6504,7 +6504,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T17:11:26-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:machindustries:4488058009",
@@ -6532,7 +6532,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T17:11:26-05:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:machindustries:4387877009",
@@ -6560,7 +6560,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T17:11:26-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:machindustries:4488051009",
@@ -6588,7 +6588,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T17:11:26-05:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:materialsecurity:c22081a6-2d51-4030-9b6a-062e8a218cdb",
@@ -6616,7 +6616,7 @@
       "compensation": null,
       "posted_at": "2026-10-16T16:20:51.875+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:mavenclinic:8860743002",
@@ -6644,7 +6644,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T14:47:13-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:mavenclinic:8924628002",
@@ -6672,7 +6672,7 @@
       "compensation": null,
       "posted_at": "2026-11-19T17:25:45-05:00",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:mavenclinic:8973344002",
@@ -6700,7 +6700,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T14:47:58-05:00",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:mavenclinic:8948506002",
@@ -6728,7 +6728,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T10:54:58-05:00",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:medsien:5290453007",
@@ -6756,7 +6756,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T04:30:01-05:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:method.security:7d5219dc-344b-4a5a-bd81-3814496c49af",
@@ -6784,7 +6784,7 @@
       "compensation": null,
       "posted_at": "2026-06-29T21:49:32.293+00:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:method.security:59d95000-941e-4362-aa6a-523f573dd560",
@@ -6812,7 +6812,7 @@
       "compensation": null,
       "posted_at": "2026-07-28T17:09:14.381+00:00",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:method.security:4d8821df-fecb-4193-aa45-73f0f907a23a",
@@ -6840,7 +6840,7 @@
       "compensation": null,
       "posted_at": "2026-11-19T13:17:30.131+00:00",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:navapbc:4450583009",
@@ -6868,7 +6868,7 @@
       "compensation": null,
       "posted_at": "2026-12-02T13:56:30-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:navapbc:4443978009",
@@ -6896,7 +6896,7 @@
       "compensation": null,
       "posted_at": "2026-11-10T15:45:37-05:00",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:navapbc:4395330009",
@@ -6924,7 +6924,7 @@
       "compensation": null,
       "posted_at": "2026-10-27T11:59:42-04:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:opswat:4669508005",
@@ -6952,7 +6952,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T14:24:30-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:opswat:4718788005",
@@ -6980,7 +6980,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T05:16:32-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:opswat:4751785005",
@@ -7008,7 +7008,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T09:17:47-05:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:opswat:4540380005",
@@ -7036,7 +7036,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T05:16:32-05:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:opswat:4753232005",
@@ -7064,7 +7064,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T05:16:32-05:00",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:oddball:8237487003",
@@ -7092,7 +7092,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T20:12:56-05:00",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:oddball:8214195003",
@@ -7120,7 +7120,7 @@
       "compensation": null,
       "posted_at": "2026-11-23T11:54:02-05:00",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:oddball:8210661003",
@@ -7148,7 +7148,7 @@
       "compensation": null,
       "posted_at": "2026-11-20T10:59:32-05:00",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:oddball:8012571003",
@@ -7176,7 +7176,7 @@
       "compensation": null,
       "posted_at": "2026-12-17T10:51:10-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:oddball:8210795003",
@@ -7204,7 +7204,7 @@
       "compensation": null,
       "posted_at": "2026-11-20T12:36:45-05:00",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8447261",
@@ -7232,7 +7232,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8347758",
@@ -7260,7 +7260,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8439442",
@@ -7288,7 +7288,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8155421",
@@ -7316,7 +7316,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T18:42:45-05:00",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8072515",
@@ -7344,7 +7344,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8213755",
@@ -7372,7 +7372,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8351434",
@@ -7400,7 +7400,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T01:01:34-05:00",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8268917",
@@ -7428,7 +7428,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8486261",
@@ -7456,7 +7456,7 @@
       "compensation": null,
       "posted_at": "2026-12-19T04:01:44-05:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8464073",
@@ -7484,7 +7484,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8335184",
@@ -7512,7 +7512,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8359941",
@@ -7540,7 +7540,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T16:54:58-05:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:7575679",
@@ -7568,7 +7568,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8332521",
@@ -7596,7 +7596,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8359929",
@@ -7624,7 +7624,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8213700",
@@ -7652,7 +7652,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8501519",
@@ -7680,7 +7680,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T15:13:09-05:00",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8248427",
@@ -7708,7 +7708,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8385706",
@@ -7736,7 +7736,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T15:53:27-05:00",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8458121",
@@ -7764,7 +7764,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8464418",
@@ -7792,7 +7792,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8097489",
@@ -7820,7 +7820,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8281941",
@@ -7848,7 +7848,7 @@
       "compensation": null,
       "posted_at": "2026-12-17T13:31:35-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:okta:8073066",
@@ -7876,7 +7876,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T12:37:26-05:00",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:ophelia:5442519008",
@@ -7904,7 +7904,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T13:49:11-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:ophelia:5443572008",
@@ -7932,7 +7932,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T14:32:20-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:picogrid:fab09061-76c4-47e1-ba3b-a3bc1b5a6cc2",
@@ -7960,7 +7960,7 @@
       "compensation": "$150K – $220K • Offers Equity",
       "posted_at": "2026-11-24T17:06:55.093+00:00",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:picogrid:e952a0e7-841c-4fb9-ac2e-a9bb2f35bce5",
@@ -7988,7 +7988,7 @@
       "compensation": "$170K – $195K • Offers Equity • Offers Bonus",
       "posted_at": "2026-07-30T23:08:11.132+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:quindar:f384450c-697b-427e-8930-58fc195016d2",
@@ -8016,7 +8016,7 @@
       "compensation": "$120K – $180K • Offers Equity",
       "posted_at": "2026-11-19T16:51:38.606+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:quindar:6c512310-7b4a-4033-8188-23cb0da40506",
@@ -8044,7 +8044,7 @@
       "compensation": "$120K – $180K • Offers Equity",
       "posted_at": "2026-11-19T16:52:41.965+00:00",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:quindar:e054da24-1e14-4d63-a7c3-1847ff96a035",
@@ -8072,7 +8072,7 @@
       "compensation": "$80K – $100K • Offers Equity • $10K – $75K Commission",
       "posted_at": "2026-11-06T01:20:15.590+00:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:8274666",
@@ -8100,7 +8100,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:40-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:8274601",
@@ -8128,7 +8128,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:40-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:7939330",
@@ -8156,7 +8156,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:38-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:8130460",
@@ -8184,7 +8184,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:38-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:7942501",
@@ -8212,7 +8212,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:38-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:8225580",
@@ -8240,7 +8240,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:40-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:8429777",
@@ -8268,7 +8268,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:44-05:00",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:7423902",
@@ -8296,7 +8296,7 @@
       "compensation": null,
       "posted_at": "2026-12-14T11:24:38-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:8327831",
@@ -8324,7 +8324,7 @@
       "compensation": null,
       "posted_at": "2026-12-17T13:18:52-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:rubrik:8386772",
@@ -8352,7 +8352,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T16:40:47-05:00",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:scout-ai:ad3dd69f-f568-4a7c-abbf-280424bc63ed",
@@ -8380,7 +8380,7 @@
       "compensation": "$135K – $190K • Offers Equity",
       "posted_at": "2026-11-26T00:30:52.170+00:00",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:scout-ai:3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
@@ -8408,7 +8408,7 @@
       "compensation": "$45 – $65 per hour",
       "posted_at": "2026-10-23T21:21:33.568+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:scout-ai:e0557d08-8678-40b6-b5b2-d24f9028b629",
@@ -8436,7 +8436,7 @@
       "compensation": "$175K – $350K • Offers Equity",
       "posted_at": "2026-11-25T01:20:45.326+00:00",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:scout-ai:91ae19c8-7c3a-4c11-be66-d75bcb885026",
@@ -8464,7 +8464,7 @@
       "compensation": "$165K – $215K • Offers Equity",
       "posted_at": "2026-10-30T16:18:20.283+00:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:scout-ai:74ccd303-02fc-4a3d-a3ab-63f924afc81b",
@@ -8492,7 +8492,7 @@
       "compensation": "$200K – $400K • Offers Equity",
       "posted_at": "2026-11-30T23:23:46.626+00:00",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:scout-ai:0e688473-bb28-44df-9320-5c883ed5feeb",
@@ -8520,7 +8520,7 @@
       "compensation": "$140K – $180K • Offers Equity",
       "posted_at": "2026-11-09T22:19:15.801+00:00",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:securityscorecard:8350285",
@@ -8549,7 +8549,7 @@
       "compensation": null,
       "posted_at": "2026-11-20T10:44:57-05:00",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:securityscorecard:8039043",
@@ -8578,7 +8578,7 @@
       "compensation": null,
       "posted_at": "2026-11-10T17:23:30-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:semgrep:fedd22ca-0772-4660-99ca-484e89566094",
@@ -8606,7 +8606,7 @@
       "compensation": null,
       "posted_at": "2026-10-02T19:05:03.894+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:sentinellabs:7823203003",
@@ -8634,7 +8634,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:38:47-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:sentinellabs:8046906003",
@@ -8662,7 +8662,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:38:47-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:sentinellabs:7733958003",
@@ -8690,7 +8690,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:38:47-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:sentinellabs:7966022003",
@@ -8718,7 +8718,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T10:31:33-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:sentinellabs:8204507003",
@@ -8746,7 +8746,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:38:47-05:00",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:shift5:6253658004",
@@ -8774,7 +8774,7 @@
       "compensation": null,
       "posted_at": "2026-11-16T12:59:41-05:00",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:0cb43260-c0d6-410d-8631-9b2017546b23",
@@ -8802,7 +8802,7 @@
       "compensation": null,
       "posted_at": "2026-08-31T20:23:30.516+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:dd943daa-5758-4e17-9bce-b657ddf242e5",
@@ -8830,7 +8830,7 @@
       "compensation": null,
       "posted_at": "2026-10-29T16:21:01.291+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:c020cb39-91e3-4686-8c66-8af0140f59ce",
@@ -8858,7 +8858,7 @@
       "compensation": null,
       "posted_at": "2026-08-25T22:25:28.982+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
@@ -8886,7 +8886,7 @@
       "compensation": null,
       "posted_at": "2026-10-22T19:44:53.854+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:e7ff5501-09ae-4f7d-acf2-54e6c817830f",
@@ -8914,7 +8914,7 @@
       "compensation": null,
       "posted_at": "2026-10-14T19:28:58.447+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:2aef75a9-8ef4-4619-87c8-16ac799e7de1",
@@ -8942,7 +8942,7 @@
       "compensation": null,
       "posted_at": "2026-11-18T19:11:25.463+00:00",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:50bce7db-bc6f-435e-a7e1-f01e76fa1bf0",
@@ -8970,7 +8970,7 @@
       "compensation": null,
       "posted_at": "2026-10-05T23:43:29.006+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:c9bc66c4-b813-4ed8-b513-c77ccad59ccf",
@@ -8998,7 +8998,7 @@
       "compensation": null,
       "posted_at": "2026-09-03T15:28:02.018+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:92ba2906-0fb9-4416-95b7-03feb8c31626",
@@ -9026,7 +9026,7 @@
       "compensation": null,
       "posted_at": "2026-10-29T22:28:06.085+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:547038e0-b191-4972-8766-f1fd176cd0d6",
@@ -9054,7 +9054,7 @@
       "compensation": null,
       "posted_at": "2026-12-11T18:31:50.091+00:00",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:82512092-2488-46fc-81cf-ab2a68b8f552",
@@ -9082,7 +9082,7 @@
       "compensation": null,
       "posted_at": "2026-08-31T20:28:39.736+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:3d8ff033-c100-44b4-9ca4-d373d08d7f9a",
@@ -9110,7 +9110,7 @@
       "compensation": null,
       "posted_at": "2026-07-02T07:13:07.123+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:a013f5f3-1f05-4374-bdad-339521a7603e",
@@ -9138,7 +9138,7 @@
       "compensation": null,
       "posted_at": "2026-10-08T18:38:52.565+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:5655fbe3-66b0-4951-afdc-3b67f71e6938",
@@ -9166,7 +9166,7 @@
       "compensation": null,
       "posted_at": "2026-03-17T20:05:18.560+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:c3a4256a-4525-443c-81d0-6f69e7c24805",
@@ -9194,7 +9194,7 @@
       "compensation": null,
       "posted_at": "2026-08-18T15:36:30.564+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:7d7dfadc-c6fd-4958-8d59-004a91bff55e",
@@ -9222,7 +9222,7 @@
       "compensation": null,
       "posted_at": "2026-03-04T18:18:02.326+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:1a904e08-c621-4cf8-8a95-de90f24f6f57",
@@ -9250,7 +9250,7 @@
       "compensation": null,
       "posted_at": "2026-11-24T21:18:25.414+00:00",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:f5235201-2208-433d-984d-197a18269728",
@@ -9278,7 +9278,7 @@
       "compensation": null,
       "posted_at": "2026-12-08T20:49:12.508+00:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:379b23ea-14ff-4602-9b79-52d00bb96fda",
@@ -9306,7 +9306,7 @@
       "compensation": null,
       "posted_at": "2026-01-21T23:41:43.230+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:skydio:16b0647d-a470-4917-9bb9-a95967828edc",
@@ -9334,7 +9334,7 @@
       "compensation": null,
       "posted_at": "2025-08-28T21:14:13.188+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:skyways:dfd8b4e6-d0a5-40f3-b4a6-f73ac46f3b13",
@@ -9362,7 +9362,7 @@
       "compensation": null,
       "posted_at": "2026-04-21T21:38:59.129000+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:skyways:e733fd23-6ea8-4aed-9532-899c4c03f63b",
@@ -9390,7 +9390,7 @@
       "compensation": null,
       "posted_at": "2026-01-22T21:12:14.082000+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "lever:skyways:fb1e015f-9278-4b95-9750-24a42488a9d3",
@@ -9418,7 +9418,7 @@
       "compensation": null,
       "posted_at": "2026-09-14T15:33:06.513000+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socket:8f9f4b7a-5933-4c07-8fec-900fe2e425c6",
@@ -9446,7 +9446,7 @@
       "compensation": null,
       "posted_at": "2026-02-12T18:32:25.197+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:3e3acfee-8e62-406c-891d-f39ca5e003b1",
@@ -9474,7 +9474,7 @@
       "compensation": "$220K – $290K • Offers Equity • Offers Bonus",
       "posted_at": "2026-05-20T13:17:16.206+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:a58029a4-786f-4ae8-a3c5-632631f68e35",
@@ -9502,7 +9502,7 @@
       "compensation": "$85K – $130K • Offers Equity • Offers Bonus • Multiple Ranges",
       "posted_at": "2026-12-18T21:46:23.986+00:00",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:fed81553-3054-4e81-8d9a-d5e5b3d2702c",
@@ -9530,7 +9530,7 @@
       "compensation": "$150K – $185K • Offers Equity • Offers Bonus",
       "posted_at": "2026-11-12T21:43:45.862+00:00",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:eda88068-dad3-44c0-8bd8-393971602aea",
@@ -9558,7 +9558,7 @@
       "compensation": "$200K – $230K • Offers Equity • Offers Bonus",
       "posted_at": "2026-05-27T17:06:00.645+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:0c0ba1fd-880b-4ace-b023-5d96a9edc86c",
@@ -9586,7 +9586,7 @@
       "compensation": "$125K – $150K • Offers Equity • Offers Bonus",
       "posted_at": "2026-12-11T15:19:05.788+00:00",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:f55fe1c9-1338-40d5-a9d0-84d37e33e37e",
@@ -9614,7 +9614,7 @@
       "compensation": "$180K – $210K • Offers Equity • Offers Bonus",
       "posted_at": "2026-01-19T17:39:58.416+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:9b3db58d-1330-44f5-9530-1f21c38519f3",
@@ -9642,7 +9642,7 @@
       "compensation": "$180K – $210K • Offers Equity • Offers Bonus",
       "posted_at": "2026-11-10T23:16:17.912+00:00",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:39f89181-37e6-4358-a959-d38966d27f32",
@@ -9670,7 +9670,7 @@
       "compensation": "$180K – $210K • Offers Equity • Offers Bonus",
       "posted_at": "2026-10-05T20:30:24.061+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:8f5ee406-e220-4b51-a455-b8fb4e01fd1a",
@@ -9698,7 +9698,7 @@
       "compensation": "$160K – $190K • Offers Equity • Offers Bonus",
       "posted_at": "2026-09-28T20:00:30.493+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:382aacca-5f17-41a9-961e-6f89982058fe",
@@ -9726,7 +9726,7 @@
       "compensation": "$230K – $270K • Offers Equity • Offers Bonus",
       "posted_at": "2026-11-13T19:29:55.151+00:00",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:bac53b72-5f0d-43dd-9807-88740b0f80f3",
@@ -9754,7 +9754,7 @@
       "compensation": "$170K – $195K • Offers Equity • Offers Bonus",
       "posted_at": "2026-10-07T16:00:53.590+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:9f8910cf-ccce-4cb0-82d0-6cc9261e67a9",
@@ -9782,7 +9782,7 @@
       "compensation": "$220K – $260K • Offers Bonus",
       "posted_at": "2026-12-01T17:07:03.922+00:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:socure:1308bc19-1316-4112-bd49-470bceff9447",
@@ -9810,7 +9810,7 @@
       "compensation": "$220K – $260K • Offers Bonus",
       "posted_at": "2026-12-01T17:04:48.975+00:00",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4750594005",
@@ -9838,7 +9838,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4765278005",
@@ -9866,7 +9866,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T18:37:02-05:00",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4764947005",
@@ -9894,7 +9894,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T15:36:21-05:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4757463005",
@@ -9922,7 +9922,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4751755005",
@@ -9950,7 +9950,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4751728005",
@@ -9978,7 +9978,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4751952005",
@@ -10006,7 +10006,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:tailscale:4764781005",
@@ -10034,7 +10034,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:talkiatry:0e6880af-3bd1-430f-a0d1-9ee1e4ba0751",
@@ -10062,7 +10062,7 @@
       "compensation": "$145K – $180K",
       "posted_at": "2026-05-20T17:49:52.582+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:talkiatry:5cc505aa-ef66-46f8-986c-a2422407bc9b",
@@ -10090,7 +10090,7 @@
       "compensation": "$180K – $210K",
       "posted_at": "2026-12-08T13:12:24.360+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:talkiatry:4a40df83-4569-470d-bfe4-e98f8d33b391",
@@ -10118,7 +10118,7 @@
       "compensation": "$165K – $205K",
       "posted_at": "2026-10-12T20:42:38.091+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:goteleport:f0ef2e82-1d4b-440c-b1b6-4f02e4472e37",
@@ -10146,7 +10146,7 @@
       "compensation": "$189,040 – $278,000 • Offers Equity • Multiple Ranges",
       "posted_at": "2026-07-24T19:14:54.718+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:goteleport:d5eb4352-e857-4678-bcc1-ae176882afb6",
@@ -10174,7 +10174,7 @@
       "compensation": "$165,920 – $244,000 • Offers Equity",
       "posted_at": "2026-03-10T16:39:57.024+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:goteleport:219963ed-01b6-4e78-a9c8-7048c0109141",
@@ -10202,7 +10202,7 @@
       "compensation": "$189K – $326K • Offers Equity • Multiple Ranges",
       "posted_at": "2026-07-17T18:26:46.382+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:tennr:638715dd-77e6-4a0e-a4d1-2f67c3dd74f8",
@@ -10230,7 +10230,7 @@
       "compensation": "$180K – $220K • Offers Equity • Offers Bonus",
       "posted_at": "2026-11-20T17:47:51.625+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:tennr:f6252f64-3984-4c8b-a1fb-7fb156ec646c",
@@ -10258,7 +10258,7 @@
       "compensation": "$200K – $220K • Offers Equity • $35K – $65K Bonus",
       "posted_at": "2026-11-25T15:46:57.348+00:00",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:tennr:69603796-04be-4b5a-b05c-1ae8b23a2121",
@@ -10286,7 +10286,7 @@
       "compensation": "$180K – $210K • Offers Equity • Offers Bonus",
       "posted_at": "2026-12-14T21:45:03.036+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:tennr:d1912437-ab15-4938-9b51-abb6e81b7f31",
@@ -10314,7 +10314,7 @@
       "compensation": "$150K – $200K • Offers Equity • Offers Bonus",
       "posted_at": "2026-12-18T15:20:35.868+00:00",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5302708007",
@@ -10342,7 +10342,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5138856007",
@@ -10370,7 +10370,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5228067007",
@@ -10398,7 +10398,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5166540007",
@@ -10426,7 +10426,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5283892007",
@@ -10454,7 +10454,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5224739007",
@@ -10482,7 +10482,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5138859007",
@@ -10510,7 +10510,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5099702007",
@@ -10538,7 +10538,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5166543007",
@@ -10566,7 +10566,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5182446007",
@@ -10594,7 +10594,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5327597007",
@@ -10624,7 +10624,7 @@
       "compensation": null,
       "posted_at": "2026-12-15T13:03:47-05:00",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5260587007",
@@ -10652,7 +10652,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5271710007",
@@ -10680,7 +10680,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5219639007",
@@ -10708,7 +10708,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5166545007",
@@ -10736,7 +10736,7 @@
       "compensation": null,
       "posted_at": "2026-12-16T16:10:12-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5182480007",
@@ -10764,7 +10764,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5230702007",
@@ -10792,7 +10792,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5283191007",
@@ -10820,7 +10820,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5257649007",
@@ -10848,7 +10848,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:trueanomalyinc:5121969007",
@@ -10876,7 +10876,7 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:twinhealth:6238505004",
@@ -10904,7 +10904,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T17:43:46-05:00",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:twinhealth:6266497004",
@@ -10932,7 +10932,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T18:00:57-05:00",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:twinhealth:6134242004",
@@ -10960,7 +10960,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T17:43:45-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:twinhealth:6181157004",
@@ -10988,7 +10988,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T17:43:45-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:twinhealth:5655780004",
@@ -11016,7 +11016,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T17:43:41-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:twinhealth:5718813004",
@@ -11044,7 +11044,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T17:43:42-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:twinhealth:6020240004",
@@ -11072,7 +11072,7 @@
       "compensation": null,
       "posted_at": "2026-11-25T17:43:44-05:00",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:vanta:19837d21-971e-4b9d-b078-320895fae28a",
@@ -11101,7 +11101,7 @@
       "compensation": "$365K – $513K • Offers Equity • Cash Range",
       "posted_at": "2026-07-06T21:11:35.974+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:vanta:91c73485-5d0c-4272-9643-401ebcfff9d1",
@@ -11130,7 +11130,7 @@
       "compensation": "$195K – $229K • Offers Equity • This role is also eligible for medical benefits, 401(k) plan, and other company perk programs.",
       "posted_at": "2026-07-10T15:10:18.843+00:00",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ashby:wraithwatch:01cecb37-a7fc-4f32-838d-8d36542f783b",
@@ -11158,7 +11158,7 @@
       "compensation": null,
       "posted_at": "2026-03-03T03:55:11.535+00:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:8400346",
@@ -11186,7 +11186,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:8010748",
@@ -11214,7 +11214,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:8230222",
@@ -11242,7 +11242,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:7716614",
@@ -11270,7 +11270,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:7612536",
@@ -11298,7 +11298,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:8263361",
@@ -11326,7 +11326,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:8356769",
@@ -11354,7 +11354,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:7994223",
@@ -11382,7 +11382,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:8082087",
@@ -11410,7 +11410,7 @@
       "compensation": null,
       "posted_at": "2026-12-18T17:01:43-05:00",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "greenhouse:zocdoc:8397026",
@@ -11438,7 +11438,7 @@
       "compensation": null,
       "posted_at": "2026-12-07T12:08:46-05:00",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     }
   ]
 }
