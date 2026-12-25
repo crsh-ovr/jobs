@@ -104,7 +104,7 @@
       "company": "Okta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 318,
+      "count": 314,
       "error": null,
       "matched": 65,
       "dropped_non_us": 41
@@ -230,7 +230,7 @@
       "company": "Vanta",
       "ats": "ashby",
       "ok": true,
-      "count": 39,
+      "count": 37,
       "error": null,
       "matched": 2,
       "dropped_non_us": 0
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 544,
+      "count": 542,
       "error": null,
       "matched": 38,
       "dropped_non_us": 0
@@ -734,10 +734,10 @@
       "company": "Medsien",
       "ats": "greenhouse",
       "ok": true,
-      "count": 36,
+      "count": 37,
       "error": null,
-      "matched": 5,
-      "dropped_non_us": 4
+      "matched": 6,
+      "dropped_non_us": 5
     },
     {
       "company": "Zocdoc",
@@ -761,9 +761,9 @@
       "company": "Komodo Health",
       "ats": "greenhouse",
       "ok": true,
-      "count": 22,
+      "count": 21,
       "error": null,
-      "matched": 6,
+      "matched": 5,
       "dropped_non_us": 0
     },
     {
@@ -832,10 +832,10 @@
   ],
   "any_failures": true,
   "us_only": true,
-  "dropped_non_us": 129,
-  "generated_at": "2026-12-24T17:32:52.365089+00:00",
-  "prior_job_count": 400,
-  "fresh_job_count": 383,
-  "total_job_count": 405,
+  "dropped_non_us": 130,
+  "generated_at": "2026-12-25T17:30:09.302730+00:00",
+  "prior_job_count": 405,
+  "fresh_job_count": 382,
+  "total_job_count": 404,
   "shrink_blocked": false
 }
