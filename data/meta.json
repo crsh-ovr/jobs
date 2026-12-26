@@ -833,8 +833,8 @@
   "any_failures": true,
   "us_only": true,
   "dropped_non_us": 130,
-  "generated_at": "2026-12-25T17:30:09.302730+00:00",
-  "prior_job_count": 405,
+  "generated_at": "2026-12-26T16:47:04.714346+00:00",
+  "prior_job_count": 404,
   "fresh_job_count": 382,
   "total_job_count": 404,
   "shrink_blocked": false
