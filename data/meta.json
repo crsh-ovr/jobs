@@ -104,7 +104,7 @@
       "company": "Okta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 314,
+      "count": 313,
       "error": null,
       "matched": 65,
       "dropped_non_us": 41
@@ -257,7 +257,7 @@
       "company": "Axonius",
       "ats": "greenhouse",
       "ok": true,
-      "count": 18,
+      "count": 19,
       "error": null,
       "matched": 2,
       "dropped_non_us": 2
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 542,
+      "count": 541,
       "error": null,
       "matched": 38,
       "dropped_non_us": 0
@@ -554,7 +554,7 @@
       "company": "Nava",
       "ats": "greenhouse",
       "ok": true,
-      "count": 21,
+      "count": 20,
       "error": null,
       "matched": 4,
       "dropped_non_us": 0
@@ -833,7 +833,7 @@
   "any_failures": true,
   "us_only": true,
   "dropped_non_us": 130,
-  "generated_at": "2026-12-26T16:47:04.714346+00:00",
+  "generated_at": "2026-12-27T17:17:09.879567+00:00",
   "prior_job_count": 404,
   "fresh_job_count": 382,
   "total_job_count": 404,
