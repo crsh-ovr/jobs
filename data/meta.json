@@ -5,7 +5,7 @@
       "company": "Horizon3.ai",
       "ats": "ashby",
       "ok": true,
-      "count": 177,
+      "count": 175,
       "error": null,
       "matched": 20,
       "dropped_non_us": 0
@@ -50,7 +50,7 @@
       "company": "Vannevar Labs",
       "ats": "greenhouse",
       "ok": true,
-      "count": 34,
+      "count": 33,
       "error": null,
       "matched": 6,
       "dropped_non_us": 0
@@ -113,7 +113,7 @@
       "company": "Huntress",
       "ats": "greenhouse",
       "ok": true,
-      "count": 44,
+      "count": 43,
       "error": null,
       "matched": 2,
       "dropped_non_us": 0
@@ -122,7 +122,7 @@
       "company": "Keeper Security",
       "ats": "greenhouse",
       "ok": true,
-      "count": 59,
+      "count": 64,
       "error": null,
       "matched": 3,
       "dropped_non_us": 2
@@ -131,7 +131,7 @@
       "company": "OPSWAT",
       "ats": "greenhouse",
       "ok": true,
-      "count": 103,
+      "count": 106,
       "error": null,
       "matched": 17,
       "dropped_non_us": 12
@@ -194,7 +194,7 @@
       "company": "UltraViolet Cyber",
       "ats": "lever",
       "ok": true,
-      "count": 23,
+      "count": 22,
       "error": null,
       "matched": 0,
       "dropped_non_us": 0
@@ -221,7 +221,7 @@
       "company": "Chainguard",
       "ats": "greenhouse",
       "ok": true,
-      "count": 84,
+      "count": 87,
       "error": null,
       "matched": 4,
       "dropped_non_us": 0
@@ -248,7 +248,7 @@
       "company": "Tailscale",
       "ats": "greenhouse",
       "ok": true,
-      "count": 102,
+      "count": 103,
       "error": null,
       "matched": 18,
       "dropped_non_us": 9
@@ -259,8 +259,8 @@
       "ok": true,
       "count": 19,
       "error": null,
-      "matched": 2,
-      "dropped_non_us": 2
+      "matched": 0,
+      "dropped_non_us": 0
     },
     {
       "company": "Semgrep",
@@ -275,7 +275,7 @@
       "company": "Teleport",
       "ats": "ashby",
       "ok": true,
-      "count": 31,
+      "count": 32,
       "error": null,
       "matched": 5,
       "dropped_non_us": 2
@@ -320,7 +320,7 @@
       "company": "HackerOne",
       "ats": "ashby",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": null,
       "matched": 1,
       "dropped_non_us": 0
@@ -347,7 +347,7 @@
       "company": "Socure",
       "ats": "ashby",
       "ok": true,
-      "count": 68,
+      "count": 67,
       "error": null,
       "matched": 12,
       "dropped_non_us": 1
@@ -383,7 +383,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 536,
+      "count": 534,
       "error": null,
       "matched": 38,
       "dropped_non_us": 0
@@ -392,7 +392,7 @@
       "company": "Rubrik",
       "ats": "greenhouse",
       "ok": true,
-      "count": 233,
+      "count": 232,
       "error": null,
       "matched": 20,
       "dropped_non_us": 11
@@ -455,7 +455,7 @@
       "company": "Applied Intuition",
       "ats": "ashby",
       "ok": true,
-      "count": 234,
+      "count": 233,
       "error": null,
       "matched": 31,
       "dropped_non_us": 3
@@ -464,7 +464,7 @@
       "company": "Harmattan AI",
       "ats": "ashby",
       "ok": true,
-      "count": 195,
+      "count": 197,
       "error": null,
       "matched": 14,
       "dropped_non_us": 9
@@ -473,7 +473,7 @@
       "company": "BRINC",
       "ats": "ashby",
       "ok": true,
-      "count": 27,
+      "count": 28,
       "error": null,
       "matched": 5,
       "dropped_non_us": 0
@@ -599,7 +599,7 @@
       "company": "Scout AI",
       "ats": "ashby",
       "ok": true,
-      "count": 42,
+      "count": 41,
       "error": null,
       "matched": 11,
       "dropped_non_us": 0
@@ -635,7 +635,7 @@
       "company": "Commure",
       "ats": "ashby",
       "ok": true,
-      "count": 64,
+      "count": 61,
       "error": null,
       "matched": 6,
       "dropped_non_us": 1
@@ -689,7 +689,7 @@
       "company": "Twin Health",
       "ats": "greenhouse",
       "ok": true,
-      "count": 37,
+      "count": 38,
       "error": null,
       "matched": 8,
       "dropped_non_us": 1
@@ -734,7 +734,7 @@
       "company": "Medsien",
       "ats": "greenhouse",
       "ok": true,
-      "count": 37,
+      "count": 38,
       "error": null,
       "matched": 6,
       "dropped_non_us": 5
@@ -752,9 +752,9 @@
       "company": "Maven Clinic",
       "ats": "greenhouse",
       "ok": true,
-      "count": 33,
+      "count": 31,
       "error": null,
-      "matched": 4,
+      "matched": 3,
       "dropped_non_us": 0
     },
     {
@@ -770,9 +770,9 @@
       "company": "Garner Health",
       "ats": "greenhouse",
       "ok": true,
-      "count": 49,
+      "count": 44,
       "error": null,
-      "matched": 5,
+      "matched": 4,
       "dropped_non_us": 0
     },
     {
@@ -788,7 +788,7 @@
       "company": "Talkiatry",
       "ats": "ashby",
       "ok": true,
-      "count": 187,
+      "count": 189,
       "error": null,
       "matched": 2,
       "dropped_non_us": 0
@@ -799,8 +799,8 @@
       "ok": true,
       "count": 420,
       "error": null,
-      "matched": 9,
-      "dropped_non_us": 2
+      "matched": 8,
+      "dropped_non_us": 1
     },
     {
       "company": "Candid Health",
@@ -832,10 +832,10 @@
   ],
   "any_failures": true,
   "us_only": true,
-  "dropped_non_us": 132,
-  "generated_at": "2026-12-28T21:20:43.979842+00:00",
-  "prior_job_count": 404,
-  "fresh_job_count": 377,
-  "total_job_count": 399,
+  "dropped_non_us": 129,
+  "generated_at": "2026-12-29T18:30:19.147328+00:00",
+  "prior_job_count": 399,
+  "fresh_job_count": 375,
+  "total_job_count": 397,
   "shrink_blocked": false
 }
