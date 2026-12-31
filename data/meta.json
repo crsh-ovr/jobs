@@ -5,7 +5,7 @@
       "company": "Horizon3.ai",
       "ats": "ashby",
       "ok": true,
-      "count": 169,
+      "count": 168,
       "error": null,
       "matched": 18,
       "dropped_non_us": 0
@@ -23,9 +23,9 @@
       "company": "Rise8",
       "ats": "greenhouse",
       "ok": true,
-      "count": 16,
+      "count": 17,
       "error": null,
-      "matched": 4,
+      "matched": 3,
       "dropped_non_us": 0
     },
     {
@@ -104,7 +104,7 @@
       "company": "Okta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 308,
+      "count": 307,
       "error": null,
       "matched": 65,
       "dropped_non_us": 41
@@ -320,7 +320,7 @@
       "company": "HackerOne",
       "ats": "ashby",
       "ok": true,
-      "count": 16,
+      "count": 14,
       "error": null,
       "matched": 1,
       "dropped_non_us": 0
@@ -383,16 +383,16 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "ok": true,
-      "count": 534,
+      "count": 531,
       "error": null,
-      "matched": 38,
+      "matched": 37,
       "dropped_non_us": 0
     },
     {
       "company": "Rubrik",
       "ats": "greenhouse",
       "ok": true,
-      "count": 234,
+      "count": 239,
       "error": null,
       "matched": 20,
       "dropped_non_us": 11
@@ -446,9 +446,9 @@
       "company": "Skydio",
       "ats": "ashby",
       "ok": true,
-      "count": 198,
+      "count": 150,
       "error": null,
-      "matched": 16,
+      "matched": 15,
       "dropped_non_us": 1
     },
     {
@@ -464,7 +464,7 @@
       "company": "Harmattan AI",
       "ats": "ashby",
       "ok": true,
-      "count": 197,
+      "count": 196,
       "error": null,
       "matched": 14,
       "dropped_non_us": 9
@@ -509,7 +509,7 @@
       "company": "Skyways",
       "ats": "lever",
       "ok": true,
-      "count": 18,
+      "count": 19,
       "error": null,
       "matched": 3,
       "dropped_non_us": 0
@@ -689,7 +689,7 @@
       "company": "Twin Health",
       "ats": "greenhouse",
       "ok": true,
-      "count": 39,
+      "count": 38,
       "error": null,
       "matched": 8,
       "dropped_non_us": 1
@@ -770,7 +770,7 @@
       "company": "Garner Health",
       "ats": "greenhouse",
       "ok": true,
-      "count": 44,
+      "count": 43,
       "error": null,
       "matched": 4,
       "dropped_non_us": 0
@@ -788,7 +788,7 @@
       "company": "Talkiatry",
       "ats": "ashby",
       "ok": true,
-      "count": 190,
+      "count": 191,
       "error": null,
       "matched": 2,
       "dropped_non_us": 0
@@ -797,7 +797,7 @@
       "company": "Lyra Health",
       "ats": "lever",
       "ok": true,
-      "count": 445,
+      "count": 444,
       "error": null,
       "matched": 8,
       "dropped_non_us": 1
@@ -833,9 +833,9 @@
   "any_failures": true,
   "us_only": true,
   "dropped_non_us": 130,
-  "generated_at": "2026-12-30T23:19:57.594958+00:00",
-  "prior_job_count": 397,
-  "fresh_job_count": 371,
-  "total_job_count": 393,
+  "generated_at": "2026-12-31T18:23:20.349389+00:00",
+  "prior_job_count": 393,
+  "fresh_job_count": 368,
+  "total_job_count": 390,
   "shrink_blocked": false
 }
